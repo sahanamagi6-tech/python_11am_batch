@@ -22,12 +22,24 @@
 #     print("Electricity Bill:Rs", bill)
 
 
-a = int(input("Enter first angle:"))
-b = int(input("Enter second angle:"))
-c = int(input("Enter third angle:"))
-if a==b and b==c and c==a:
-    print("Equilateral triangle")
-elif a==b or b==c or c==a:
-    print("Isosceles Triangle")
+# a = int(input("Enter first angle:"))
+# b = int(input("Enter second angle:"))
+# c = int(input("Enter third angle:"))
+# if a==b and b==c and c==a:
+#     print("Equilateral triangle")
+# elif a==b or b==c or c==a:
+#     print("Isosceles Triangle")
+# else:
+#     print("Scalene Triangle")
+
+
+pin = 1234
+amount = 7000
+balance = 5000
+if pin == 1234:
+    if amount <+ balance:
+        print("Collect your cash")
+    else:
+        print("Insufficient balance")
 else:
-    print("Scalene Triangle")
+    print("Wrong PIN")
