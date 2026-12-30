@@ -12,11 +12,22 @@
 
 
 
-units = int(input("Enter number units used:"))
-if units <= 100:
-    bill = units * 1
-elif units <= 200:
-    bill = 100 * 1 + (units - 100) * 2
+# units = int(input("Enter number units used:"))
+# if units <= 100:
+#     bill = units * 1
+# elif units <= 200:
+#     bill = 100 * 1 + (units - 100) * 2
+# else:
+#     bill = 100 * 1 + 100 * 2 + (units - 200) * 5
+#     print("Electricity Bill:Rs", bill)
+
+
+a = int(input("Enter first angle:"))
+b = int(input("Enter second angle:"))
+c = int(input("Enter third angle:"))
+if a==b and b==c and c==a:
+    print("Equilateral triangle")
+elif a==b or b==c or c==a:
+    print("Isosceles Triangle")
 else:
-    bill = 100 * 1 + 100 * 2 + (units - 200) * 5
-    print("Electricity Bill:Rs", bill)
+    print("Scalene Triangle")
